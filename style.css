@@ -1,0 +1,674 @@
+/* =================================
+   ToolBox - Main Style
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: Arial, sans-serif;
+}
+
+
+/* =================================
+   Header
+================================= */
+
+.header {
+    height: 70px;
+    border-bottom: 1px solid #eeeeee;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background: #ffffff;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    text-decoration: none;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    color: #2563eb;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #666666;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #2563eb;
+}
+
+
+/* =================================
+   Main
+================================= */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+
+/* =================================
+   Hero
+================================= */
+
+.hero {
+    padding: 80px 0 65px;
+    max-width: 760px;
+}
+
+.small-title {
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.12;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.description {
+    color: #666666;
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+/* =================================
+   Buttons
+================================= */
+
+.main-button,
+.secondary-button {
+    display: inline-block;
+
+    padding: 12px 23px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.main-button {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.main-button:hover {
+    background: #1d4ed8;
+}
+
+.secondary-button {
+    border: 1px solid #dddddd;
+    color: #333333;
+    background: #ffffff;
+}
+
+.secondary-button:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+
+/* =================================
+   Tools Section
+================================= */
+
+.tools-section {
+    padding: 25px 0 75px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    font-size: 26px;
+    color: #111111;
+}
+
+.section-title > a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.section-label {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+
+/* =================================
+   Tools Grid
+================================= */
+
+.tools-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* =================================
+   Tool Card
+================================= */
+
+.tool-card {
+    display: block;
+
+    text-decoration: none;
+
+    color: inherit;
+
+    border: 1px solid #e8e8e8;
+
+    border-radius: 12px;
+
+    padding: 24px;
+
+    background: #ffffff;
+
+    transition: 0.2s;
+}
+
+.tool-card:hover {
+    border-color: #cbdafc;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.05);
+
+    transform: translateY(-2px);
+}
+
+.tool-icon {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 9px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+
+    font-size: 20px;
+
+    margin-bottom: 17px;
+}
+
+.tool-card h3 {
+    font-size: 18px;
+    margin-bottom: 7px;
+    color: #222222;
+}
+
+.tool-card p {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.tool-link {
+    color: #2563eb;
+    font-size: 13px;
+}
+
+
+/* =================================
+   Info Box
+================================= */
+
+.info-box {
+    border-top: 1px solid #eeeeee;
+    border-bottom: 1px solid #eeeeee;
+
+    padding: 40px 0;
+
+    margin-bottom: 70px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+}
+
+.info-icon {
+    font-size: 30px;
+}
+
+.info-box h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.info-box p:last-child {
+    color: #666666;
+    font-size: 14px;
+}
+
+
+/* =================================
+   CTA
+================================= */
+
+.cta {
+    text-align: center;
+
+    padding: 55px 20px;
+
+    margin-bottom: 70px;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 12px;
+}
+
+.cta h2 {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.cta p {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+
+/* =================================
+   Tool Inputs
+================================= */
+
+.tool-card input,
+.tool-card textarea,
+.tool-card select {
+    width: 100%;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 7px;
+
+    padding: 11px;
+
+    margin-top: 8px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #222222;
+}
+
+.tool-card textarea {
+    min-height: 100px;
+
+    resize: vertical;
+}
+
+.tool-card input:focus,
+.tool-card textarea:focus,
+.tool-card select:focus {
+    border-color: #2563eb;
+}
+
+
+/* =================================
+   Tool Buttons
+================================= */
+
+.tool-card button {
+    width: 100%;
+
+    border: none;
+
+    border-radius: 7px;
+
+    padding: 11px;
+
+    margin-top: 10px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.tool-card button:hover {
+    background: #1d4ed8;
+}
+
+
+/* =================================
+   Results
+================================= */
+
+.tool-result {
+    margin-top: 13px;
+
+    padding: 10px;
+
+    min-height: 20px;
+
+    color: #333333;
+
+    font-size: 14px;
+
+    word-break: break-word;
+}
+
+
+/* =================================
+   Footer
+================================= */
+
+.footer {
+    border-top: 1px solid #eeeeee;
+
+    padding: 28px 7%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: #888888;
+
+    font-size: 13px;
+
+    background: #fafafa;
+}
+
+.footer strong {
+    color: #333333;
+    font-size: 15px;
+}
+
+.footer p {
+    margin-top: 3px;
+}
+
+
+/* =================================
+   Search
+================================= */
+
+.search-box {
+    width: 100%;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 9px;
+
+    padding: 14px 16px;
+
+    margin-bottom: 18px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    background: #ffffff;
+}
+
+.search-box:focus {
+    border-color: #2563eb;
+}
+
+
+/* =================================
+   Categories
+================================= */
+
+.category-buttons {
+    display: flex;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
+}
+
+.category-button {
+    border: 1px solid #dddddd;
+
+    background: #ffffff;
+
+    color: #555555;
+
+    border-radius: 7px;
+
+    padding: 8px 13px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+.category-button:hover,
+.category-button.active {
+    background: #2563eb;
+
+    border-color: #2563eb;
+
+    color: #ffffff;
+}
+
+
+/* =================================
+   Hidden
+================================= */
+
+.tool-card.hidden {
+    display: none;
+}
+
+
+/* =================================
+   Back To Top
+================================= */
+
+.back-top {
+    position: fixed;
+
+    bottom: 20px;
+    left: 20px;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+
+    z-index: 90;
+}
+
+.back-top.show {
+    display: flex;
+}
+
+
+/* =================================
+   Mobile
+================================= */
+
+@media (max-width: 750px) {
+
+    .header {
+        padding: 0 20px;
+        height: 64px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 55px 0 45px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        align-items: center;
+    }
+
+    .section-title h2 {
+        font-size: 22px;
+    }
+
+    .info-box {
+        margin-bottom: 45px;
+    }
+
+    .cta {
+        margin-bottom: 45px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+
+/* =================================
+   Small Phones
+================================= */
+
+@media (max-width: 400px) {
+
+    main {
+        padding: 0 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .main-button,
+    .secondary-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .tool-card {
+        padding: 20px;
+    }
+}

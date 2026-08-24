@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="جميع أدوات ToolBox اليومية">
+
+    <title>ToolBox - الأدوات</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        ToolBox
+    </a>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="tools.html" class="active">الأدوات</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<section class="hero">
+
+    <p class="small-title">
+        ToolBox
+    </p>
+
+    <h1>
+        الأدوات
+    </h1>
+
+    <p class="description">
+        اختر الأداة التي تحتاجها واستخدمها مباشرة.
+    </p>
+
+</section>
+
+
+<section class="tools-section">
+
+    <!-- البحث -->
+
+    <input
+        type="search"
+        id="toolSearch"
+        class="search-box"
+        placeholder="🔎 ابحث عن أداة..."
+        autocomplete="off"
+    >
+
+
+    <!-- التصنيفات -->
+
+    <div class="category-buttons">
+
+        <button
+            class="category-button active"
+            data-category="all">
+            الكل
+        </button>
+
+        <button
+            class="category-button"
+            data-category="math">
+            الحساب
+        </button>
+
+        <button
+            class="category-button"
+            data-category="text">
+            النصوص واللغة
+        </button>
+
+        <button
+            class="category-button"
+            data-category="time">
+            الوقت
+        </button>
+
+        <button
+            class="category-button"
+            data-category="tools">
+            أدوات أخرى
+        </button>
+
+    </div>
+
+
+    <div class="tools-grid" id="toolsGrid">
+
+
+        <!-- الحاسبة -->
+
+        <div
+            class="tool-card"
+            id="calculator"
+            data-category="math"
+            data-name="الحاسبة calculator">
+
+            <div class="tool-icon">🧮</div>
+
+            <h3>الحاسبة</h3>
+
+            <p>
+                إجراء العمليات الحسابية الأساسية.
+            </p>
+
+            <input
+                type="text"
+                id="calculatorInput"
+                placeholder="مثال: 25 + 10"
+            >
+
+            <button onclick="calculate()">
+                احسب
+            </button>
+
+            <div
+                id="calculatorResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- النسبة -->
+
+        <div
+            class="tool-card"
+            id="percentage"
+            data-category="math"
+            data-name="النسبة المئوية percentage">
+
+            <div class="tool-icon">%</div>
+
+            <h3>النسبة المئوية</h3>
+
+            <p>
+                احسب نسبة رقم من قيمة أخرى.
+            </p>
+
+            <input
+                type="number"
+                id="percentageNumber"
+                placeholder="الرقم"
+            >
+
+            <input
+                type="number"
+                id="percentageTotal"
+                placeholder="القيمة الكلية"
+            >
+
+            <button onclick="calculatePercentage()">
+                احسب النسبة
+            </button>
+
+            <div
+                id="percentageResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- عداد النص -->
+
+        <div
+            class="tool-card"
+            id="text"
+            data-category="text"
+            data-name="عداد النص النصوص words characters">
+
+            <div class="tool-icon">Aa</div>
+
+            <h3>عداد النص</h3>
+
+            <p>
+                احسب عدد الكلمات والحروف.
+            </p>
+
+            <textarea
+                id="textInput"
+                placeholder="اكتب النص هنا..."
+            ></textarea>
+
+            <button onclick="countText()">
+                حساب
+            </button>
+
+            <div
+                id="textResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- العمر -->
+
+        <div
+            class="tool-card"
+            id="age"
+            data-category="tools"
+            data-name="حاسبة العمر age">
+
+            <div class="tool-icon">🎂</div>
+
+            <h3>حاسبة العمر</h3>
+
+            <p>
+                احسب عمرك بالسنوات.
+            </p>
+
+            <input
+                type="date"
+                id="birthDate"
+            >
+
+            <button onclick="calculateAge()">
+                احسب العمر
+            </button>
+
+            <div
+                id="ageResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- المحول -->
+
+        <div
+            class="tool-card"
+            id="converter"
+            data-category="tools"
+            data-name="محول الوحدات تحويل converter">
+
+            <div class="tool-icon">↔</div>
+
+            <h3>محول الوحدات</h3>
+
+            <p>
+                حوّل بين الطول والوزن والحرارة.
+            </p>
+
+            <select
+                id="conversionType"
+                onchange="updateConversionLabels()">
+
+                <option value="length">
+                    الطول
+                </option>
+
+                <option value="weight">
+                    الوزن
+                </option>
+
+                <option value="temperature">
+                    الحرارة
+                </option>
+
+            </select>
+
+            <input
+                type="number"
+                id="conversionInput"
+                placeholder="أدخل القيمة"
+            >
+
+            <select id="conversionDirection">
+
+                <option value="meter-km">
+                    متر → كيلومتر
+                </option>
+
+                <option value="meter-cm">
+                    متر → سنتيمتر
+                </option>
+
+                <option value="km-meter">
+                    كيلومتر → متر
+                </option>
+
+                <option value="cm-meter">
+                    سنتيمتر → متر
+                </option>
+
+            </select>
+
+            <button onclick="convertUnits()">
+                تحويل
+            </button>
+
+            <div
+                id="converterResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- المؤقت -->
+
+        <div
+            class="tool-card"
+            id="timer"
+            data-category="time"
+            data-name="المؤقت timer وقت">
+
+            <div class="tool-icon">⏱</div>
+
+            <h3>المؤقت</h3>
+
+            <p>
+                مؤقت بسيط بالدقائق.
+            </p>
+
+            <input
+                type="number"
+                id="timerInput"
+                placeholder="عدد الدقائق"
+                min="1"
+            >
+
+            <button onclick="startTimer()">
+                بدء المؤقت
+            </button>
+
+            <div
+                id="timerResult"
+                class="tool-result">
+                00:00
+            </div>
+
+        </div>
+
+
+        <!-- المترجم -->
+
+        <div
+            class="tool-card"
+            id="translator"
+            data-category="text"
+            data-name="المترجم translator ترجمة">
+
+            <div class="tool-icon">文</div>
+
+            <h3>المترجم</h3>
+
+            <p>
+                ترجم العبارات المتوفرة بسرعة.
+            </p>
+
+            <select id="sourceLanguage">
+
+                <option value="ar">
+                    العربية
+                </option>
+
+                <option value="en">
+                    English
+                </option>
+
+                <option value="fr">
+                    Français
+                </option>
+
+                <option value="es">
+                    Español
+                </option>
+
+            </select>
+
+            <select id="targetLanguage">
+
+                <option value="en">
+                    English
+                </option>
+
+                <option value="ar">
+                    العربية
+                </option>
+
+                <option value="fr">
+                    Français
+                </option>
+
+                <option value="es">
+                    Español
+                </option>
+
+            </select>
+
+            <textarea
+                id="translatorInput"
+                placeholder="اكتب النص هنا..."
+            ></textarea>
+
+            <button onclick="translateText()">
+                ترجمة
+            </button>
+
+            <div
+                id="translatorResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- الخصم -->
+
+        <div
+            class="tool-card"
+            id="discount"
+            data-category="math"
+            data-name="حاسبة الخصم discount سعر">
+
+            <div class="tool-icon">💰</div>
+
+            <h3>حاسبة الخصم</h3>
+
+            <p>
+                احسب السعر النهائي بعد الخصم.
+            </p>
+
+            <input
+                type="number"
+                id="priceInput"
+                placeholder="السعر"
+            >
+
+            <input
+                type="number"
+                id="discountInput"
+                placeholder="نسبة الخصم %"
+            >
+
+            <button onclick="calculateDiscount()">
+                احسب السعر
+            </button>
+
+            <div
+                id="discountResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- كلمة المرور -->
+
+        <div
+            class="tool-card"
+            id="password"
+            data-category="tools"
+            data-name="مولد كلمات المرور password">
+
+            <div class="tool-icon">🔐</div>
+
+            <h3>مولد كلمات المرور</h3>
+
+            <p>
+                أنشئ كلمة مرور عشوائية.
+            </p>
+
+            <input
+                type="number"
+                id="passwordLength"
+                value="12"
+                min="4"
+                max="40"
+                placeholder="طول كلمة المرور"
+            >
+
+            <button onclick="generatePassword()">
+                إنشاء كلمة مرور
+            </button>
+
+            <div
+                id="passwordResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- الألوان -->
+
+        <div
+            class="tool-card"
+            id="colors"
+            data-category="tools"
+            data-name="مولد الألوان colors color">
+
+            <div class="tool-icon">🎨</div>
+
+            <h3>مولد الألوان</h3>
+
+            <p>
+                احصل على لون عشوائي وكوده.
+            </p>
+
+            <button onclick="generateColor()">
+                توليد لون
+            </button>
+
+            <div
+                id="colorPreview"
+                style="
+                width:100%;
+                height:70px;
+                border-radius:8px;
+                margin-top:12px;
+                border:1px solid #eeeeee;
+                ">
+            </div>
+
+            <div
+                id="colorResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+        <!-- الأرقام -->
+
+        <div
+            class="tool-card"
+            id="random"
+            data-category="math"
+            data-name="مولد الأرقام random رقم عشوائي">
+
+            <div class="tool-icon">🔢</div>
+
+            <h3>مولد الأرقام</h3>
+
+            <p>
+                اختر رقمًا عشوائيًا بين رقمين.
+            </p>
+
+            <input
+                type="number"
+                id="randomMin"
+                placeholder="من"
+            >
+
+            <input
+                type="number"
+                id="randomMax"
+                placeholder="إلى"
+            >
+
+            <button onclick="generateRandomNumber()">
+                توليد الرقم
+            </button>
+
+            <div
+                id="randomResult"
+                class="tool-result">
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <div
+        id="noResults"
+        style="
+        display:none;
+        text-align:center;
+        padding:40px 10px;
+        color:#777;
+        ">
+
+        لا توجد أداة مطابقة لبحثك.
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div>
+        <strong>ToolBox</strong>
+
+        <p>
+            أدوات بسيطة، استخدام أسهل.
+        </p>
+    </div>
+
+    <div>
+        <p>
+            © 2026 ToolBox
+        </p>
+    </div>
+
+</footer>
+
+
+<button
+    id="backTop"
+    class="back-top"
+    aria-label="العودة للأعلى">
+
+    ↑
+
+</button>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
